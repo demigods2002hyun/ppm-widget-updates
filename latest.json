@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/demigods2002hyun/ppm-widget-updates/releases/download/v1.4/PPM_Contract_Widget_v1.4.apk",
-  "sha256": "1c4922b98b7fc7406829406301e5e5ffc372e4c9f5081a06cbcf527219f0f735",
-  "notes": "앱과 위젯을 깔끔한 업무용 디자인으로 정리했습니다.\r\n월사용료 표시를 앱·위젯·위젯 미리보기에서 제거했습니다.\r\n외부 웹 대시보드는 열기 전 금액 표시 가능성을 안내합니다.\r\n기존 Google 연동·계약 집계·꾸미기·자동 업데이트 알림은 유지합니다."
+  "versionCode": 9,
+  "versionName": "1.4.1",
+  "apkUrl": "https://github.com/demigods2002hyun/ppm-widget-updates/releases/download/v1.4.1/PPM_Contract_Widget_v1.4.1.apk",
+  "sha256": "f0dd24bdaf742b52a05d69f346549df498e6f45d3e5664272ac160f78cbdd5f0",
+  "notes": "앱과 위젯을 깔끔한 업무용 디자인으로 정리했습니다.\r\n꾸미기 선택 상자의 배경과 펼침 표시를 개선했습니다.\r\n월사용료 표시를 앱·위젯·위젯 미리보기에서 제거했습니다.\r\n외부 웹 대시보드는 열기 전 금액 표시 가능성을 안내합니다.\r\n기존 Google 연동·계약 집계·꾸미기·자동 업데이트 알림은 유지합니다."
 }
