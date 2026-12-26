@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.4.1",
-  "apkUrl": "https://github.com/demigods2002hyun/ppm-widget-updates/releases/download/v1.4.1/PPM_Contract_Widget_v1.4.1.apk",
-  "sha256": "f0dd24bdaf742b52a05d69f346549df498e6f45d3e5664272ac160f78cbdd5f0",
-  "notes": "앱과 위젯을 깔끔한 업무용 디자인으로 정리했습니다.\r\n꾸미기 선택 상자의 배경과 펼침 표시를 개선했습니다.\r\n월사용료 표시를 앱·위젯·위젯 미리보기에서 제거했습니다.\r\n외부 웹 대시보드는 열기 전 금액 표시 가능성을 안내합니다.\r\n기존 Google 연동·계약 집계·꾸미기·자동 업데이트 알림은 유지합니다."
+  "versionCode": 10,
+  "versionName": "1.5.0",
+  "apkUrl": "https://github.com/demigods2002hyun/ppm-widget-updates/releases/download/v1.5.0/PPM_Contract_Widget_v1.5.0.apk",
+  "sha256": "fe5aedbe406109fdc7e90d927b97b52c4602f38835786996bf1f3020060f5977",
+  "notes": "기존 디자인을 보존하고 레이어 카드·월간 글라스·업무 보드·리뉴얼 타임라인을 추가했습니다. 앱과 위젯 디자인을 각각 선택할 수 있습니다. 레이어 카드는 실제 대시보드 순서대로 위아래 스와이프하며 넘길 수 있습니다. 월간 글라스는 진한 네이비 바탕과 두께·명암을 준 입체 사각형 반투명 카드로 월별 갱신 대상을 보여 줍니다. 앱 아래쪽에 전체 고객 계약 목록과 검색을 추가해 고객명·계약 구분·담당자·만료일·갱신일을 확인할 수 있습니다. 계약 구분은 첫 새로고침 후 채워집니다. 앱 동작 효과·글라스 불투명도·위젯 표시 월을 설정할 수 있습니다. 기존 Google 연동·업데이트 알림과 월사용료 숨김을 유지합니다. 업데이트 후 기존 디자인이 유지되며 꾸미기에서 새 디자인을 선택해 적용할 수 있습니다."
 }
